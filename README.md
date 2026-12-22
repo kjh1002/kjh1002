@@ -7,17 +7,7 @@
 </picture>
 </p>
 
-<h2 align="center">개발자 김준혁입니다.</h2>
-<p align="center">
-  <strong>이지렌트</strong>에서 월세 카드 결제와 임대인 송금을 연동했습니다.<br>
-  <strong>우리반 사진지킴이</strong>에서는 교사가 아이들의 얼굴을 가리고 사진을 공유할 수 있도록 편집기와 서버를 만들었습니다.
-</p>
-<p align="center"><sub>서경대학교 소프트웨어학과 졸업 예정</sub></p>
-
-<p align="center">
-  <a href="mailto:wnsgur39393@gmail.com"><img src="./assets/brand-gmail.svg" width="82" alt="Gmail"></a>
-  <a href="https://github.com/kjh1002"><img src="./assets/brand-github.svg" width="89" alt="GitHub"></a>
-</p>
+<h2 align="center">KIM JUNHYUK</h2>
 
 <h3 align="center">Quick Navigation</h3>
 
