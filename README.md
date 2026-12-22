@@ -23,8 +23,7 @@
   <a href="#easyrent"><strong>EasyRent</strong></a>&emsp;
   <a href="#photo-guard"><strong>Photo&nbsp;Guard</strong></a>&emsp;
   <a href="#pumlog"><strong>PUMLOG</strong></a>&emsp;
-  <a href="#other-projects"><strong>Others</strong></a>&emsp;
-  <a href="#engineering"><strong>Engineering</strong></a>
+  <a href="#other-projects"><strong>Others</strong></a>
 </p>
 
 <a name="tech-stack"></a>
@@ -280,24 +279,5 @@ SNS 광고를 보는 사람이 판매 문구를 뉴스 자료와 대조해 볼 �
 개발팀이 프로젝트에 사용한 오픈소스를 확인할 수 있도록 GitHub 저장소를 분석해 TTA 표준 형식의 소프트웨어 구성 명세서(SBOM)를 만드는 도구를 개발했습니다. 저장소에 정의된 인프라 구성도 시각화했습니다.
 
 </details>
-
-<p align="right"><a href="#profile-top">Back to top ↑</a></p>
-
-<a name="engineering"></a>
-
-## 개발하면서 내린 결정
-
-<h3>이지렌트 배포 파일은 왜 컸을까?</h3>
-
-코드를 한 줄만 바꿔도 서버 두 대에 라이브러리까지 담긴 155MB짜리 파일을 보냈습니다. 라이브러리와 애플리케이션 코드를 분리한 뒤에는 의존성이 바뀌지 않으면 코드만 전송합니다.
-
-<blockquote>의존성이 같은 배포에서 전송하는 파일 크기　<strong>155MB → 약 0.9MB</strong></blockquote>
-
-<h3>AI의 코드 리뷰를 어디까지 반영했을까?</h3>
-
-사진지킴이에서 Claude로 구현한 코드를 Codex로 검토했습니다.
-
-- **수정한 부분**　한 제휴사가 사진을 한꺼번에 올리면 다른 제휴사의 전송도 늦어질 수 있었습니다. 제휴사별 동시 업로드 수를 제한하고 회귀 테스트를 추가했습니다.
-- **그대로 둔 부분**　개발용 API 문서가 외부에 노출될 수 있다는 지적이 있어 배포 설정을 확인했습니다. 운영 환경에서는 문서가 열리지 않아 코드를 유지했습니다.
 
 <p align="right"><a href="#profile-top">Back to top ↑</a></p>
