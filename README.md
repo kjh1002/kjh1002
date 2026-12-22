@@ -3,7 +3,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
-  <img src="./assets/header.svg" width="100%" alt="KIM JUNHYUK · Software Developer · Backend, AI Services, Cloud">
+  <img src="./assets/header.svg" width="100%" alt="KIM JUNHYUK · Software Developer · Full-Stack, AI, Security">
 </picture>
 </p>
 
