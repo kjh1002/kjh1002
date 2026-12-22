@@ -1,95 +1,309 @@
-# 👋 안녕하세요, 김준혁입니다
+<a name="profile-top"></a>
 
-**"만든 서비스를 직접 배포하고, 운영하면서 끝까지 지키는 소프트웨어 개발자입니다."**
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="100%" alt="KIM JUNHYUK · Software Developer · Backend, AI Services, Cloud">
+</picture>
+</p>
 
-노드코퍼레이션과 프리랜서 계약을 맺고 월세 카드 납부 서비스 **이지렌트**의 백엔드·인프라·보안을 맡고 있습니다. 기능을 만들고 나면 운영 중에 어디서 깨지고 어떻게 뚫릴 수 있는지 확인해서 막아 둡니다.
+<h2 align="center">개발자 김준혁입니다.</h2>
+<p align="center">
+  <strong>이지렌트</strong>에서 월세 카드 결제와 임대인 송금을 연동했습니다.<br>
+  <strong>우리반 사진지킴이</strong>에서는 교사가 아이들의 얼굴을 가리고 사진을 공유할 수 있도록 편집기와 서버를 만들었습니다.
+</p>
+<p align="center"><sub>서경대학교 소프트웨어학과 졸업 예정</sub></p>
 
-- 🔭 **Focus:** 서비스 보안, 개인정보 보호, 배포·운영 자동화
-- 🏢 **Now:** 노드코퍼레이션 프리랜서 개발자 (이지렌트 백엔드·운영)
-- 🎓 **School:** 서경대학교 소프트웨어학과 4학년
+<p align="center">
+  <a href="mailto:wnsgur39393@gmail.com"><img src="./assets/brand-gmail.svg" width="82" alt="Gmail"></a>
+  <a href="https://github.com/kjh1002"><img src="./assets/brand-github.svg" width="89" alt="GitHub"></a>
+</p>
 
-<br>
+<h3 align="center">Quick Navigation</h3>
 
-## 🚀 Key Achievements
+<p align="center">
+  <a href="#easyrent"><strong>EasyRent</strong></a>&emsp;
+  <a href="#photo-guard"><strong>Photo&nbsp;Guard</strong></a>&emsp;
+  <a href="#pumlog"><strong>PUMLOG</strong></a>&emsp;
+  <a href="#other-projects"><strong>Others</strong></a>&emsp;
+  <a href="#engineering"><strong>Engineering</strong></a>&emsp;
+  <a href="#tech-stack"><strong>Tech&nbsp;Stack</strong></a>&emsp;
+  <a href="#awards"><strong>Awards</strong></a>
+</p>
 
-### 🛡️ Security & Privacy
-- **검증 없는 로그인 API 폐지:** 소셜 계정 식별값만 보내면 로그인 토큰을 내주는 공개 API가 있어서, 식별값을 아는 사람은 남의 계정으로 들어갈 수 있었습니다. 이 API를 없앴고, 같은 점검에서 나온 웹훅 위조, 인증번호 무차별 대입, 남의 계약 파일 열람도 막았습니다. [이지렌트]
-- **계좌번호 암호화 키 분리:** 계좌번호를 AES-256-GCM으로 암호화하고 마스터 키는 클라우드 HSM에만 둡니다. 예전 방식으로 저장된 데이터는 그대로 읽히고, 배치가 차례로 새 방식으로 다시 암호화합니다. [이지렌트]
-- **개인정보 열람 기록:** 관리자 화면은 개인정보를 가려서 보여 주고, 열람할 때마다 서버에 기록합니다. 기록에 실패하면 내용을 내려보내지 않습니다. 탈퇴한 회원의 정보는 30일 보관하던 것을 바로 파기하도록 바꿨습니다. [이지렌트]
-- **사진을 저장하지 않는 서버:** 아이 얼굴은 교사 브라우저에서 가리고, 서버는 가린 사진을 제휴사로 넘기기만 합니다. 원본과 결과물 모두 서버에 남지 않습니다. [사진지킴이]
-- **출석 인증번호 검증:** 대리 출석을 막으려고 인증번호 유효 시간을 2~3분으로 줄였습니다. 서버는 오늘 등록된 차시인지, 휴강은 아닌지 확인한 뒤에만 번호를 발급합니다. [부트캠프 LMS]
+<a name="easyrent"></a>
 
-### ⚙️ Infra & Operations
-- **배포 전송량 155MB → 0.9MB:** 배포할 때마다 155MB짜리 jar를 두 노드에 통째로 보내느라 145초가 걸렸습니다. 라이브러리와 코드를 계층으로 나눠서, 라이브러리가 바뀌지 않으면 코드 0.9MB만 보냅니다. [이지렌트]
-- **배포 실패 시 자동 복귀:** 새 버전이 기동에 실패하면 이전 릴리스로 돌아갑니다. 암호화 키 서비스에 연결되지 않으면 기존 컨테이너를 내리기 전에 배포를 멈춥니다. 클라우드 DNS 갱신이 늦어 서버가 뜨지 못한 장애를 겪은 뒤에 넣었습니다. [이지렌트]
-- **롤링 배포 7.5분 → 2.5분:** 연결 종료 대기 시간과 상태 확인 주기를 조정해 노드 2대를 교체하는 시간을 줄였습니다. [사진지킴이]
-- **첫 화면 이미지 6.2MB → 342KB:** 290px로 표시되는 그림 9개가 1254px PNG를 담고 있어서 WebP로 바꿨습니다. [이지렌트]
-- **DB 비밀번호 교체로 생긴 장애 복구:** 관리형 DB는 비밀번호를 7일마다 바꾸는데 서버는 시작할 때만 읽어서, 9일 넘게 DB 인증에 실패했습니다. 상태 확인에 DB 연결을 넣어 교체 뒤에는 서버가 다시 뜨도록 고쳤고, 그동안 쌓인 수집 작업 261건을 다시 처리했습니다. [품록]
-- **Terraform으로 만든 운영 환경:** 로드밸런서, 접속용 Bastion, 백엔드 2대, DB 2대를 Terraform 코드로 구성했습니다. [사진지킴이]
+## 이지렌트
 
-<br>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/easyrent-mobile.png">
+  <img src="./assets/easyrent.png" width="100%" alt="이지렌트 주소 등록 화면과 월세 납부 흐름. 카드 결제 후 송금일을 확인해 임대인 계좌로 이체합니다.">
+</picture>
+</p>
 
-## 🛠 Tech Stack
+세입자가 카드로 월세를 내면 납부일에 맞춰 임대인 계좌로 송금하는 서비스입니다.
 
-**Languages**
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white)
+<blockquote>
+  <strong>2026년 3월 ~ 현재</strong> · 노드코퍼레이션<br>
+  신영에스엘피 개발 계약 <strong>약 5,700만 원</strong>
+</blockquote>
 
-**Backend & Frontend**
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=SpringBoot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=React&logoColor=61DAFB)
+<h3>맡은 일</h3>
 
-**Data**
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=MariaDB&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=Redis&logoColor=white)
+프리랜서로 참여해 백엔드와 관리자 화면을 개발하고 배포와 운영까지 맡고 있습니다.
 
-**Infrastructure & DevOps**
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=Oracle&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=Cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=Terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=GitHubActions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=Prometheus&logoColor=white)
+- **결제와 송금**　발주처·결제대행사와 조건을 정하고 Spring Boot에 다날 카드 결제와 빅스페이먼츠 송금을 연동했습니다.
+- **관리자 화면**　운영자가 당일 송금 예정 건과 이체 실패 건을 한눈에 볼 수 있도록 구분했습니다.
 
-<br>
+<h3>송금은 끝났는데 확인증이 안 오면?</h3>
 
-## 📂 Projects
+송금에 성공해도 이체확인증 조회는 실패할 수 있습니다. **송금 성공을 먼저 기록**하고 확인증은 나중에 첨부할 수 있게 했습니다.
 
-### 🏢 프리랜서 (노드코퍼레이션)
+같은 송금 결과가 다시 오면 요청 번호와 주문 번호로 거래를 찾아 이미 처리한 건은 건너뜁니다.
 
-**제때(ZETTE) · 이지렌트(EasyRent)** · `2026.04 ~ 운영 중`<br>
-월세를 카드로 결제하면 임대인 계좌로 송금해 주는 서비스입니다. 같은 기능을 이름과 운영사가 다른 두 서비스로 운영하고 있어서, 이지렌트에서 먼저 고친 뒤 제때에 옮깁니다. 두 서비스의 백엔드·인프라·보안과 관리자 콘솔을 맡고 있습니다.<br>
-이지렌트: [Backend](https://github.com/kjh1002/easyrent-backend) · [Frontend](https://github.com/kjh1002/easyrent-frontend) · [Admin](https://github.com/kjh1002/easyrent-admin) / 제때: 🔒 비공개
+<p><a href="https://github.com/kjh1002/easyrent-backend/blob/main/src/test/java/com/easyrent/backend/domain/v1/payment/service/TransferServiceWebhookTest.java">테스트 보기 · 중복 통지와 이체확인증 조회 실패 →</a></p>
 
-**홈옵션(HomeOption)** · `2026.08 ~ 2026.09` · 🔒 비공개<br>
-분양받은 집을 실사 3D로 둘러보며 옵션을 고르고 카드로 결제하는 서비스입니다. 주문·결제 서버를 새로 만들고, Cloudflare Pages Functions에 있던 주문 API를 이 서버로 옮겼습니다.
+<h3>임차인과 결제자가 다를 때</h3>
 
-### 🎓 공모전 · 교내
+부모님 명의의 계약을 자녀가 대신 결제할 수도 있습니다. 두 사람의 이름이 다르다는 이유만으로 검수를 보류하지 않습니다.
 
-**우리반 사진지킴이** · `2026.10`<br>
-알림장 앱이 결제창처럼 불러 쓰는 아이 얼굴 가림 화면입니다. 2026 제13회 SW 개발보안 경진대회 트랙 A에 2인 팀으로 출품했고, 백엔드·인프라·보안을 맡았습니다.<br>
-[Backend](https://github.com/kjh1002/photo-guard-be) · [Frontend](https://github.com/kjh1002/photo-guard-fe) · [제휴사 데모](https://github.com/kjh1002/photo-guard-demo-host)
+서버는 Gemini가 계약서에서 읽은 **임대인 이름, 월세, 계좌, 주소**를 신청 내용과 대조합니다. 하나라도 다르면 운영자가 직접 확인합니다.
 
-**품록(PUMLOG)** · `2026.08 ~ 2026.12` · 🔒 비공개<br>
-산 물건의 영수증, 보증 기한, 중고 시세를 제품 카드 하나로 관리하는 서비스로, 기획부터 배포까지 혼자 개발했습니다(코드 작성은 2026년 11월부터). 영수증 사진을 올리면 AI가 읽어 제품 카드를 만들고, 중고 거래 사이트 시세를 사흘마다 모읍니다. 서비스 코드와 AWS 운영 환경(Terraform)을 만들어 실제 도메인으로 배포했습니다.
+<p>
+  <a href="https://github.com/kjh1002/easyrent-backend"><img src="./assets/blue-backend.svg" width="94" alt="이지렌트 Backend"></a>
+  <a href="https://github.com/kjh1002/easyrent-frontend"><img src="./assets/blue-frontend.svg" width="97" alt="이지렌트 Frontend"></a>
+  <a href="https://github.com/kjh1002/easyrent-admin"><img src="./assets/blue-admin.svg" width="77" alt="이지렌트 Admin"></a>
+</p>
 
-**OpenCheckup** · `2026.08` · 🔒 비공개<br>
-GitHub 저장소 주소를 넣으면 국내 표준(TTA) 형식의 SBOM을 만들고 취약점을 진단합니다. 저장소에 선언된 인프라 구성을 읽어 위험한 요청 흐름도 그림으로 보여 줍니다. 2026 ICT 표준 챌린지 공모전 출품작입니다.
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
 
-**서경대 청년도약 부트캠프 웹사이트 · LMS** · `2026.07 ~ 2026.11` · 🔒 비공개<br>
-부트캠프 소개 사이트와, 수강신청부터 출석·이수 판정까지 처리하는 LMS입니다. 팀으로 만들어 학교 서버에서 운영했고, 저는 화면 개발과 배포를 주로 맡았습니다. 학교 서버가 내부망이라 자동 배포가 닿지 않아서 이미지를 직접 빌드해 올렸습니다.
+<a name="photo-guard"></a>
 
-### 🧪 개인
+## 우리반 사진지킴이
 
-**toss-trader** · `2026.09` · 🔒 비공개<br>
-증권사 Open API로 주식을 자동 매매하는 봇과 운영 대시보드입니다. 시세 수집, 전략, 위험 관리, 백테스트를 갖췄고 기본은 모의 체결입니다. 실주문은 환경 변수 설정, 모드 전환, 시간 제한이 있는 활성화를 모두 거쳐야 나가며 재시작하면 꺼집니다.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/photoguard-mobile.png">
+  <img src="./assets/photoguard.png" width="100%" alt="우리반 사진지킴이의 단체·개별 사진 선택 화면. 브라우저에서 얼굴을 가린 뒤 알림장으로 보냅니다.">
+</picture>
+</p>
 
-<sub>공개 레포는 비공개 원본에서 운영 주소·식별자·개인정보를 예시 값으로 바꾼 사본입니다.</sub>
+단체 사진에는 얼굴을 공개해도 되는 아이와 가려야 하는 아이가 함께 찍힙니다. 교사가 쓰던 알림장에서 사진을 열고, 얼굴이 가려진 상태에서 공개할 아이만 선택할 수 있게 했습니다.
 
-<br>
+<blockquote>
+  <strong>2026년 10월</strong> · 퍼플팀 2인<br>
+  백엔드 · 편집기 초기 구현 · 인프라 · 보안
+</blockquote>
 
-## 📫 Contact
-- **Email:** wnsgur39393@gmail.com
+<h3>역할 분담</h3>
+
+- **제가 맡은 일**　편집기의 첫 버전을 만들고 FastAPI 서버를 시연용 알림장 앱과 연결했습니다.
+- **팀원이 맡은 일**　편집 화면과 얼굴 탐지 기능을 개선하고, 사진에 보이지 않는 표식을 넣는 기능을 개발했습니다.
+
+<h3>원본 사진은 어디에 남을까?</h3>
+
+교사의 브라우저에서 얼굴을 찾아 가린 뒤 **편집한 사진만 서버로 보냅니다.** 서버는 사진을 알림장 앱에 전달한 뒤 파일을 보관하지 않습니다.
+
+<h3>알림장 앱이 응답하지 않을 때</h3>
+
+알림장 앱이 사진을 받은 직후 연결이 끊기면 교사는 게시 여부를 알기 어렵습니다. 이때 바로 재전송하면 사진이 두 번 올라갈 수 있습니다.
+
+이 경우를 **전달 여부 미확인**으로 표시했습니다. 같은 전송 화면은 다시 열리지 않게 하고, 알림장에 사진이 올라갔는지 먼저 확인해 달라고 안내합니다.
+
+<p><a href="https://github.com/kjh1002/photo-guard-be/blob/main/tests/test_delivery.py">테스트 보기 · 알림장 수신 후 서버 기록 실패 →</a></p>
+
+<p>
+  <a href="https://github.com/kjh1002/photo-guard-be"><img src="./assets/violet-backend.svg" width="94" alt="사진지킴이 Backend"></a>
+  <a href="https://github.com/kjh1002/photo-guard-fe"><img src="./assets/violet-frontend.svg" width="97" alt="사진지킴이 Frontend"></a>
+  <a href="https://github.com/kjh1002/photo-guard-demo-host"><img src="./assets/violet-demo.svg" width="74" alt="사진지킴이 제휴사 Demo"></a>
+</p>
+
+![퍼플팀 수상 내역 · 제13회 소프트웨어 개발보안 경진대회 최우수상](./assets/prize.svg)
+
+<sub>두 프로젝트의 공개 저장소는 운영 주소와 식별 정보 등을 예시 값으로 바꾼 열람용 사본입니다.</sub>
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
+
+<a name="pumlog"></a>
+
+## <img src="./assets/pumlog.svg" width="26" alt=""> 품록 · PUMLOG
+
+제품을 수리하거나 중고로 팔 때 영수증과 보증 조건을 다시 찾는 수고를 덜고 싶었습니다. 품록에 영수증을 등록하면 제품별 보증 조건과 A/S 접수처, 중고 시세를 한곳에서 확인할 수 있습니다.
+
+<blockquote>
+  <strong>2026년 8월 ~ 12월</strong> · 1인 개발 · <sub>Private</sub><br>
+  React 화면 · Spring Boot 서버 · AWS 배포
+</blockquote>
+
+<h3>구매일과 보증 조건 확인</h3>
+
+- **구매일**　Amazon Bedrock의 Claude가 두 영수증에서 서로 다른 구매일을 읽으면 두 날짜를 모두 보여 주고 사용자가 선택하게 했습니다.
+- **보증 조건**　제조사 공식 문서에서 찾은 보증 조건과 A/S 접수처를 정리하고, AI 비서에서도 조회할 수 있도록 MCP 도구를 만들었습니다.
+
+<h3>중고 시세 분류와 갱신</h3>
+
+모델명과 용량으로 먼저 매물을 분류하고, 후보를 하나로 좁히기 어려울 때만 Claude에 보냅니다.
+
+시세 파일이 순서대로 도착하지 않아도 **가장 최근에 수집한 가격**이 남는지 테스트했습니다.
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/price-mobile.svg">
+  <img src="./assets/price.svg" width="100%" alt="시세 갱신 테스트 예시. 11월 27일의 50만 원 매물에 11월 19일의 65만 원 기록이 뒤늦게 들어와도 50만 원을 유지합니다.">
+</picture>
+</p>
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
+
+<a name="other-projects"></a>
+
+## 다른 프로젝트
+
+<h4><img src="./assets/card.svg" width="19" alt=""> 제때 · ZETTE　<sub>Private</sub></h4>
+
+이지렌트와 같은 월세 납부 기능을 다른 운영사에서도 쓸 수 있게 한 서비스입니다. 두 서비스의 서버와 관리자 화면을 맡아 한쪽에서 수정한 결제 로직을 다른 쪽에도 반영했습니다.
+
+<h4><img src="./assets/home.svg" width="19" alt=""> 홈옵션 · HomeOption　<sub>Private</sub></h4>
+
+아파트 입주 예정자가 3D로 집을 둘러보며 옵션을 고르고 결제하는 서비스입니다. 주문·결제 서버를 만들고 기존 주문 API를 이 서버로 옮겼습니다.
+
+<h4><img src="./assets/book.svg" width="19" alt=""> 서경대 청년도약 부트캠프 홈페이지 · LMS　<sub>Private</sub></h4>
+
+LMS 개발 계약 규모 **1,300만 원**  
+지원자는 홈페이지에서 교육과정을 비교하고, 수강생과 운영자는 LMS에서 수강 신청부터 출석과 이수 여부까지 확인합니다. 두 사이트의 화면 개발과 교내 서버 배포를 맡았습니다.
+
+<h4><img src="./assets/book.svg" width="19" alt=""> <a href="https://github.com/2026-SKU-CAMPUSTHON/campus-lms-agent">캠퍼스 학습실</a>　<sub>Public</sub></h4>
+
+<strong>연합 공모전 대상</strong> · 서경대학교 이공대학
+
+교수가 강의 자료를 올리면 AI가 퀴즈를 만들고, 교수가 검토한 문제만 학생에게 공개합니다. 학생은 오답을 복습하고 강의 Q&A에서 답변의 출처를 확인할 수 있습니다.
+
+저는 시연 화면과 교수·학생별 사용 절차를 결과보고서에 정리해 저장소에 올렸습니다.
+
+<details>
+<summary><strong>다른 프로젝트 4개 더 보기</strong></summary>
+
+<h4><img src="./assets/chart.svg" width="19" alt=""> toss-trader　<sub>Private</sub></h4>
+
+매매 전략을 실제 주문 전에 시험하려고 증권사 Open API를 연결한 봇과 대시보드를 만들었습니다. 과거 시세로 전략을 비교하고 모의 체결 결과를 확인할 수 있습니다.
+
+<h4><img src="./assets/web.svg" width="19" alt=""> 머니모니　<sub>Private</sub></h4>
+
+수입과 지출을 기록하고 소비 패턴을 확인하는 가계부입니다. 팀에서 배포 자동화를 맡아 코드가 바뀌면 서버에도 반영되도록 구성했습니다.
+
+<h4><img src="./assets/box.svg" width="19" alt=""> 광고성분표 · ADient　<sub>Private</sub></h4>
+
+SNS 광고를 보는 사람이 판매 문구를 뉴스 자료와 대조해 볼 수 있는 서비스입니다. 분석 결과를 일괄 검토하는 기능과 평가 코드를 보완했습니다.
+
+<h4><img src="./assets/lens.svg" width="19" alt=""> OpenCheckup　<sub>Private</sub></h4>
+
+개발팀이 프로젝트에 사용한 오픈소스를 확인할 수 있도록 GitHub 저장소를 분석해 TTA 표준 형식의 소프트웨어 구성 명세서(SBOM)를 만드는 도구를 개발했습니다. 저장소에 정의된 인프라 구성도 시각화했습니다.
+
+</details>
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
+
+<a name="engineering"></a>
+
+## 개발하면서 내린 결정
+
+<h3>이지렌트 배포 파일은 왜 컸을까?</h3>
+
+코드를 한 줄만 바꿔도 서버 두 대에 라이브러리까지 담긴 155MB짜리 파일을 보냈습니다. 라이브러리와 애플리케이션 코드를 분리한 뒤에는 의존성이 바뀌지 않으면 코드만 전송합니다.
+
+<blockquote>의존성이 같은 배포에서 전송하는 파일 크기　<strong>155MB → 약 0.9MB</strong></blockquote>
+
+<h3>AI의 코드 리뷰를 어디까지 반영했을까?</h3>
+
+사진지킴이에서 Claude로 구현한 코드를 Codex로 검토했습니다.
+
+- **수정한 부분**　한 제휴사가 사진을 한꺼번에 올리면 다른 제휴사의 전송도 늦어질 수 있었습니다. 제휴사별 동시 업로드 수를 제한하고 회귀 테스트를 추가했습니다.
+- **그대로 둔 부분**　개발용 API 문서가 외부에 노출될 수 있다는 지적이 있어 배포 설정을 확인했습니다. 운영 환경에서는 문서가 열리지 않아 코드를 유지했습니다.
+
+<p><a href="https://github.com/kjh1002/photo-guard-be/blob/main/docs/%EA%B0%9C%EB%B0%9C/%EB%A6%AC%EB%B7%B0%EB%A1%9C%EA%B7%B8.md">코드 리뷰와 판단 기록 보기 →</a></p>
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
+
+<a name="tech-stack"></a>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack-banner.svg" width="100%" alt="Tech Stack">
+</picture>
+</p>
+
+<p align="center"><img src="./assets/stack-overview.svg" width="384" alt="Java, Python, TypeScript, JavaScript, React, Vite, Spring Boot, FastAPI, PostgreSQL, Redis, Docker, AWS, Claude, Gemini"></p>
+
+<p align="center"><strong>Languages</strong></p>
+<p align="center">
+  <img src="./assets/brand-java.svg" width="74" alt="Java">
+  <img src="./assets/brand-python.svg" width="94" alt="Python">
+  <img src="./assets/brand-typescript-icon.svg" width="119" alt="TypeScript">
+  <img src="./assets/brand-javascript.svg" width="119" alt="JavaScript">
+</p>
+
+<p align="center"><strong>Frontend</strong></p>
+<p align="center">
+  <img src="./assets/brand-react.svg" width="83" alt="React">
+  <img src="./assets/brand-vitejs.svg" width="70" alt="Vite">
+</p>
+
+<p align="center"><strong>Backend</strong></p>
+<p align="center">
+  <img src="./assets/brand-springboot.svg" width="126" alt="Spring Boot">
+  <img src="./assets/brand-fastapi-icon.svg" width="93" alt="FastAPI">
+</p>
+
+<p align="center"><strong>Data</strong></p>
+<p align="center">
+  <img src="./assets/brand-mariadb-icon.svg" width="99" alt="MariaDB">
+  <img src="./assets/brand-postgresql.svg" width="124" alt="PostgreSQL">
+  <img src="./assets/brand-redis.svg" width="78" alt="Redis">
+</p>
+
+<p align="center"><strong>AI</strong></p>
+<p align="center">
+  <img src="./assets/brand-aws-bedrock.svg" width="160" alt="Amazon Bedrock">
+  <img src="./assets/brand-claude-icon.svg" width="92" alt="Claude">
+  <img src="./assets/brand-google-gemini-icon.svg" width="86" alt="Gemini">
+  <img src="./assets/brand-model-context-protocol-icon.svg" width="69" alt="MCP">
+</p>
+
+<p align="center"><strong>Infra</strong></p>
+<p align="center">
+  <img src="./assets/brand-aws.svg" width="70" alt="AWS">
+  <img src="./assets/brand-oracle.svg" width="64" alt="OCI">
+  <img src="./assets/brand-docker-icon.svg" width="93" alt="Docker">
+  <img src="./assets/brand-terraform-icon.svg" width="118" alt="Terraform">
+</p>
+
+<p align="center"><strong>Tools</strong></p>
+<p align="center">
+  <img src="./assets/brand-git-icon.svg" width="63" alt="Git">
+  <img src="./assets/brand-githubactions.svg" width="149" alt="GitHub Actions">
+  <img src="./assets/brand-codex.svg" width="85" alt="Codex">
+  <img src="./assets/brand-figma.svg" width="82" alt="Figma">
+</p>
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
+
+<a name="awards"></a>
+
+## <img src="./assets/award.svg" width="24" alt=""> 수상과 자격
+
+<h4>수상</h4>
+
+- **최우수상** · 제13회 소프트웨어 개발보안 경진대회, 우리반 사진지킴이
+- **대상** · 서경대학교 이공대학 소프트웨어학과 × 전자컴퓨터공학과 연합 공모전, 캠퍼스 학습실
+
+<h4>자격</h4>
+
+정보처리기사 · PCCP Java Lv.3
+
+---
+
+<img src="./assets/mail.svg" width="18" alt=""> **김준혁**　[wnsgur39393@gmail.com](mailto:wnsgur39393@gmail.com)　·　[GitHub](https://github.com/kjh1002)
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
