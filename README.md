@@ -143,13 +143,17 @@
 
 같은 송금 결과가 다시 오면 요청 번호와 주문 번호로 거래를 찾아 이미 처리한 건은 건너뜁니다.
 
-<p><a href="https://github.com/kjh1002/easyrent-backend/blob/main/src/test/java/com/easyrent/backend/domain/v1/payment/service/TransferServiceWebhookTest.java">테스트 보기 · 중복 통지와 이체확인증 조회 실패 →</a></p>
-
 <h3>임차인과 결제자가 다를 때</h3>
 
 부모님 명의의 계약을 자녀가 대신 결제할 수도 있습니다. 두 사람의 이름이 다르다는 이유만으로 검수를 보류하지 않습니다.
 
 서버는 Gemini가 계약서에서 읽은 **임대인 이름, 월세, 계좌, 주소**를 신청 내용과 대조합니다. 하나라도 다르면 운영자가 직접 확인합니다.
+
+<h3>가입 혜택은 전화번호당 한 번만 지급합니다</h3>
+
+가입할 때 주는 쿠폰은 한 번 쓰고 탈퇴한 뒤 다시 가입하면 계속 받을 수 있었습니다. 같은 사람인지 알아보려면 탈퇴한 뒤에도 식별값을 남겨야 하는데, 이 값도 개인정보입니다.
+
+전화번호 원본은 탈퇴와 함께 지우고 **되돌릴 수 없게 변환한 값만 1년** 보관합니다. 개인정보 보호법 제15조 제1항 제6호(정당한 이익)를 근거로 확인했고, 보관 항목과 기간을 개인정보 처리방침에 적었습니다.
 
 <p>
   <a href="https://github.com/kjh1002/easyrent-backend"><img src="./assets/blue-backend.svg" width="94" alt="이지렌트 Backend"></a>
