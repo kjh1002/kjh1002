@@ -48,6 +48,9 @@
   <img src="./assets/brand-python.svg" width="94" alt="Python">
   <img src="./assets/brand-typescript-icon.svg" width="119" alt="TypeScript">
   <img src="./assets/brand-javascript.svg" width="119" alt="JavaScript">
+  <img src="./assets/brand-c.svg" width="51" alt="C">
+  <img src="./assets/brand-cplusplus.svg" width="67" alt="C++">
+  <img src="./assets/brand-rust.svg" width="75" alt="Rust">
 </p>
 
 <p align="center"><strong>Frontend</strong></p>
