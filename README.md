@@ -9,16 +9,10 @@
 
 <h2 align="center">KIM JUNHYUK</h2>
 <p align="center">
-  화면을 만드는 일로 시작해 서버와 인프라, 보안까지 맡는 범위를 넓혀 왔습니다.<br>
-  결제와 아이들 사진처럼 실수하면 안 되는 서비스를 만들고, 출시한 뒤에도 직접 운영합니다.<br>
-  요즘은 서비스가 지켜야 할 개인정보 관련 법도 함께 공부하고 있습니다.
+  개발은 좋아해야 오래 할 수 있는 일이라고 생각합니다.<br>
+  좋아하니까 계속 찾아보게 되고, 어떻게 짤지 고민하게 되고, 서비스가 처음부터 끝까지 어떻게 흘러가는지 알게 됩니다.
 </p>
 <p align="center"><sub>서경대학교 소프트웨어학과 졸업 예정</sub></p>
-
-<p align="center">
-  <a href="mailto:wnsgur39393@gmail.com"><img src="./assets/brand-gmail.svg" width="82" alt="Gmail"></a>
-  <a href="https://github.com/kjh1002"><img src="./assets/brand-github.svg" width="89" alt="GitHub"></a>
-</p>
 
 <h3 align="center">Quick Navigation</h3>
 
