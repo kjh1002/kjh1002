@@ -8,18 +8,107 @@
 </p>
 
 <h2 align="center">KIM JUNHYUK</h2>
+<p align="center">
+  <strong>이지렌트</strong>에서 월세 카드 결제와 임대인 송금을 연동했습니다.<br>
+  <strong>우리반 사진지킴이</strong>에서는 교사가 아이들의 얼굴을 가리고 사진을 공유할 수 있도록 편집기와 서버를 만들었습니다.
+</p>
+<p align="center"><sub>서경대학교 소프트웨어학과 졸업 예정</sub></p>
+
+<p align="center">
+  <a href="mailto:wnsgur39393@gmail.com"><img src="./assets/brand-gmail.svg" width="82" alt="Gmail"></a>
+  <a href="https://github.com/kjh1002"><img src="./assets/brand-github.svg" width="89" alt="GitHub"></a>
+</p>
 
 <h3 align="center">Quick Navigation</h3>
 
 <p align="center">
+  <a href="#tech-stack"><strong>Tech&nbsp;Stack</strong></a>&emsp;
+  <a href="#awards"><strong>Awards</strong></a>&emsp;
   <a href="#easyrent"><strong>EasyRent</strong></a>&emsp;
   <a href="#photo-guard"><strong>Photo&nbsp;Guard</strong></a>&emsp;
   <a href="#pumlog"><strong>PUMLOG</strong></a>&emsp;
   <a href="#other-projects"><strong>Others</strong></a>&emsp;
-  <a href="#engineering"><strong>Engineering</strong></a>&emsp;
-  <a href="#tech-stack"><strong>Tech&nbsp;Stack</strong></a>&emsp;
-  <a href="#awards"><strong>Awards</strong></a>
+  <a href="#engineering"><strong>Engineering</strong></a>
 </p>
+
+<a name="tech-stack"></a>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack-banner.svg" width="100%" alt="Tech Stack">
+</picture>
+</p>
+
+<p align="center"><img src="./assets/stack-overview.svg" width="384" alt="Java, Python, TypeScript, JavaScript, React, Vite, Spring Boot, FastAPI, PostgreSQL, Redis, Docker, AWS, Claude, Gemini"></p>
+
+<p align="center"><strong>Languages</strong></p>
+<p align="center">
+  <img src="./assets/brand-java.svg" width="74" alt="Java">
+  <img src="./assets/brand-python.svg" width="94" alt="Python">
+  <img src="./assets/brand-typescript-icon.svg" width="119" alt="TypeScript">
+  <img src="./assets/brand-javascript.svg" width="119" alt="JavaScript">
+</p>
+
+<p align="center"><strong>Frontend</strong></p>
+<p align="center">
+  <img src="./assets/brand-react.svg" width="83" alt="React">
+  <img src="./assets/brand-vitejs.svg" width="70" alt="Vite">
+</p>
+
+<p align="center"><strong>Backend</strong></p>
+<p align="center">
+  <img src="./assets/brand-springboot.svg" width="126" alt="Spring Boot">
+  <img src="./assets/brand-fastapi-icon.svg" width="93" alt="FastAPI">
+</p>
+
+<p align="center"><strong>Data</strong></p>
+<p align="center">
+  <img src="./assets/brand-mariadb-icon.svg" width="99" alt="MariaDB">
+  <img src="./assets/brand-postgresql.svg" width="124" alt="PostgreSQL">
+  <img src="./assets/brand-redis.svg" width="78" alt="Redis">
+</p>
+
+<p align="center"><strong>AI</strong></p>
+<p align="center">
+  <img src="./assets/brand-aws-bedrock.svg" width="160" alt="Amazon Bedrock">
+  <img src="./assets/brand-claude-icon.svg" width="92" alt="Claude">
+  <img src="./assets/brand-google-gemini-icon.svg" width="86" alt="Gemini">
+  <img src="./assets/brand-model-context-protocol-icon.svg" width="69" alt="MCP">
+</p>
+
+<p align="center"><strong>Infra</strong></p>
+<p align="center">
+  <img src="./assets/brand-aws.svg" width="70" alt="AWS">
+  <img src="./assets/brand-oracle.svg" width="64" alt="OCI">
+  <img src="./assets/brand-docker-icon.svg" width="93" alt="Docker">
+  <img src="./assets/brand-terraform-icon.svg" width="118" alt="Terraform">
+</p>
+
+<p align="center"><strong>Tools</strong></p>
+<p align="center">
+  <img src="./assets/brand-git-icon.svg" width="63" alt="Git">
+  <img src="./assets/brand-githubactions.svg" width="149" alt="GitHub Actions">
+  <img src="./assets/brand-codex.svg" width="85" alt="Codex">
+  <img src="./assets/brand-figma.svg" width="82" alt="Figma">
+</p>
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
+
+<a name="awards"></a>
+
+## <img src="./assets/award.svg" width="24" alt=""> Awards &amp; Certifications
+
+<h4>Awards</h4>
+
+- **최우수상** · 제13회 소프트웨어 개발보안 경진대회, 우리반 사진지킴이
+- **대상** · 서경대학교 이공대학 소프트웨어학과 × 전자컴퓨터공학과 연합 공모전, 캠퍼스 학습실
+
+<h4>Certifications</h4>
+
+정보처리기사 · PCCP Java Lv.3
+
+<p align="right"><a href="#profile-top">Back to top ↑</a></p>
 
 <a name="easyrent"></a>
 
@@ -119,6 +208,8 @@
 
 ## <img src="./assets/pumlog.svg" width="26" alt=""> 품록 · PUMLOG
 
+<img src="./assets/pumlog-system.jpg" width="100%" alt="품록 AWS 시스템 구성도">
+
 제품을 수리하거나 중고로 팔 때 영수증과 보증 조건을 다시 찾는 수고를 덜고 싶었습니다. 품록에 영수증을 등록하면 제품별 보증 조건과 A/S 접수처, 중고 시세를 한곳에서 확인할 수 있습니다.
 
 <blockquote>
@@ -136,13 +227,6 @@
 모델명과 용량으로 먼저 매물을 분류하고, 후보를 하나로 좁히기 어려울 때만 Claude에 보냅니다.
 
 시세 파일이 순서대로 도착하지 않아도 **가장 최근에 수집한 가격**이 남는지 테스트했습니다.
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/price-mobile.svg">
-  <img src="./assets/price.svg" width="100%" alt="시세 갱신 테스트 예시. 11월 27일의 50만 원 매물에 11월 19일의 65만 원 기록이 뒤늦게 들어와도 50만 원을 유지합니다.">
-</picture>
-</p>
 
 <p align="right"><a href="#profile-top">Back to top ↑</a></p>
 
@@ -214,83 +298,6 @@ SNS 광고를 보는 사람이 판매 문구를 뉴스 자료와 대조해 볼 �
 <p><a href="https://github.com/kjh1002/photo-guard-be/blob/main/docs/%EA%B0%9C%EB%B0%9C/%EB%A6%AC%EB%B7%B0%EB%A1%9C%EA%B7%B8.md">코드 리뷰와 판단 기록 보기 →</a></p>
 
 <p align="right"><a href="#profile-top">Back to top ↑</a></p>
-
-<a name="tech-stack"></a>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
-  <img src="./assets/stack-banner.svg" width="100%" alt="Tech Stack">
-</picture>
-</p>
-
-<p align="center"><img src="./assets/stack-overview.svg" width="384" alt="Java, Python, TypeScript, JavaScript, React, Vite, Spring Boot, FastAPI, PostgreSQL, Redis, Docker, AWS, Claude, Gemini"></p>
-
-<p align="center"><strong>Languages</strong></p>
-<p align="center">
-  <img src="./assets/brand-java.svg" width="74" alt="Java">
-  <img src="./assets/brand-python.svg" width="94" alt="Python">
-  <img src="./assets/brand-typescript-icon.svg" width="119" alt="TypeScript">
-  <img src="./assets/brand-javascript.svg" width="119" alt="JavaScript">
-</p>
-
-<p align="center"><strong>Frontend</strong></p>
-<p align="center">
-  <img src="./assets/brand-react.svg" width="83" alt="React">
-  <img src="./assets/brand-vitejs.svg" width="70" alt="Vite">
-</p>
-
-<p align="center"><strong>Backend</strong></p>
-<p align="center">
-  <img src="./assets/brand-springboot.svg" width="126" alt="Spring Boot">
-  <img src="./assets/brand-fastapi-icon.svg" width="93" alt="FastAPI">
-</p>
-
-<p align="center"><strong>Data</strong></p>
-<p align="center">
-  <img src="./assets/brand-mariadb-icon.svg" width="99" alt="MariaDB">
-  <img src="./assets/brand-postgresql.svg" width="124" alt="PostgreSQL">
-  <img src="./assets/brand-redis.svg" width="78" alt="Redis">
-</p>
-
-<p align="center"><strong>AI</strong></p>
-<p align="center">
-  <img src="./assets/brand-aws-bedrock.svg" width="160" alt="Amazon Bedrock">
-  <img src="./assets/brand-claude-icon.svg" width="92" alt="Claude">
-  <img src="./assets/brand-google-gemini-icon.svg" width="86" alt="Gemini">
-  <img src="./assets/brand-model-context-protocol-icon.svg" width="69" alt="MCP">
-</p>
-
-<p align="center"><strong>Infra</strong></p>
-<p align="center">
-  <img src="./assets/brand-aws.svg" width="70" alt="AWS">
-  <img src="./assets/brand-oracle.svg" width="64" alt="OCI">
-  <img src="./assets/brand-docker-icon.svg" width="93" alt="Docker">
-  <img src="./assets/brand-terraform-icon.svg" width="118" alt="Terraform">
-</p>
-
-<p align="center"><strong>Tools</strong></p>
-<p align="center">
-  <img src="./assets/brand-git-icon.svg" width="63" alt="Git">
-  <img src="./assets/brand-githubactions.svg" width="149" alt="GitHub Actions">
-  <img src="./assets/brand-codex.svg" width="85" alt="Codex">
-  <img src="./assets/brand-figma.svg" width="82" alt="Figma">
-</p>
-
-<p align="right"><a href="#profile-top">Back to top ↑</a></p>
-
-<a name="awards"></a>
-
-## <img src="./assets/award.svg" width="24" alt=""> 수상과 자격
-
-<h4>수상</h4>
-
-- **최우수상** · 제13회 소프트웨어 개발보안 경진대회, 우리반 사진지킴이
-- **대상** · 서경대학교 이공대학 소프트웨어학과 × 전자컴퓨터공학과 연합 공모전, 캠퍼스 학습실
-
-<h4>자격</h4>
-
-정보처리기사 · PCCP Java Lv.3
 
 ---
 

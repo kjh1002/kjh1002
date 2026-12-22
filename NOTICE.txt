@@ -1,4 +1,5 @@
 Brand marks belong to their respective owners.
+PUMLOG system diagram uses AWS Architecture Icons and Simple Icons (Claude).
 Simple Icons (CC0) https://simpleicons.org/
 SVG Logos (CC0) https://github.com/gilbarbara/logos
 Devicon (MIT) https://github.com/devicons/devicon
