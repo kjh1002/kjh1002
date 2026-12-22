@@ -108,7 +108,7 @@
 
 <h4>Certifications</h4>
 
-정보처리기사 · PCCP Java Lv.3
+정보처리기사 · PCCP Java Lv.3 · TOEIC Speaking IM3
 
 <p align="right"><a href="#profile-top">Back to top ↑</a></p>
 
