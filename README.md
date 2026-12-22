@@ -245,14 +245,14 @@
 
 <h4><img src="./assets/home.svg" width="19" alt=""> 홈옵션 · HomeOption　<sub>Private</sub></h4>
 
-아파트 입주 예정자가 3D로 집을 둘러보며 옵션을 고르고 결제하는 서비스입니다. 주문·결제 서버를 만들고 기존 주문 API를 이 서버로 옮겼습니다.
+아파트 입주 예정자가 3D로 집을 둘러보며 옵션을 고르고 결제하는 서비스입니다. 주문·결제 서버를 만들고 기존 주문 API를 이 서버로 옮겼습니다. [homeoption.co.kr](https://homeoption.co.kr)에서 운영 중입니다.
 
 <h4><img src="./assets/book.svg" width="19" alt=""> 서경대 청년도약 부트캠프 홈페이지 · LMS　<sub>Private</sub></h4>
 
 LMS 개발 계약 규모 **1,300만 원**  
 지원자는 홈페이지에서 교육과정을 비교하고, 수강생과 운영자는 LMS에서 수강 신청부터 출석과 이수 여부까지 확인합니다. 두 사이트의 화면 개발과 교내 서버 배포를 맡았습니다.
 
-LMS는 화면 약 30개, API 121개, 데이터 테이블 29개 규모이고 지금도 운영하며 관리하고 있습니다. [bootcamp.skuniv.ac.kr](https://bootcamp.skuniv.ac.kr) · [bootcamplms.skuniv.ac.kr](https://bootcamplms.skuniv.ac.kr)
+LMS는 지금 3개 트랙의 학습자 **154명**이 쓰고 있고, 출시 뒤에도 계속 운영하며 관리하고 있습니다. 화면 약 30개, API 121개, 데이터 테이블 29개 규모입니다. [bootcamp.skuniv.ac.kr](https://bootcamp.skuniv.ac.kr) · [bootcamplms.skuniv.ac.kr](https://bootcamplms.skuniv.ac.kr)
 
 <h4><img src="./assets/book.svg" width="19" alt=""> 캠퍼스 학습실</h4>
 
