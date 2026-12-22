@@ -77,6 +77,7 @@
   <img src="./assets/brand-aws-bedrock.svg" width="160" alt="Amazon Bedrock">
   <img src="./assets/brand-claude-icon.svg" width="92" alt="Claude">
   <img src="./assets/brand-google-gemini-icon.svg" width="86" alt="Gemini">
+  <img src="./assets/brand-jev.svg" width="65" alt="Jev">
   <img src="./assets/brand-model-context-protocol-icon.svg" width="69" alt="MCP">
 </p>
 
