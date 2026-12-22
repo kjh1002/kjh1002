@@ -111,6 +111,10 @@
 
 <p align="right"><a href="#profile-top">Back to top ↑</a></p>
 
+<a name="projects"></a>
+
+<h1 align="center">Projects</h1>
+
 <a name="easyrent"></a>
 
 ## <img src="./assets/easyrent-logo.svg" height="20" alt=""> 이지렌트
