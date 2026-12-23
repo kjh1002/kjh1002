@@ -11,7 +11,7 @@
 <p align="center">
   <strong>개발이란 정성이라고 생각합니다.</strong><br>
   무엇을 만드는지, 왜 만들어야 하는지부터 고민하고 정성을 다해 만듭니다.<br>
-  화면에서 시작해 서버와 인프라, 보안으로 범위를 넓혔고, 지금은 서비스가 지켜야 할 법까지 공부하고 있습니다.
+  화면에서 시작해 서버와 인프라, 보안으로 범위를 넓혔고, 서비스가 지켜야 할 법까지 공부해 개인정보관리사(CPPG)를 취득했습니다.
 </p>
 <p align="center"><sub>서경대학교 소프트웨어학과 졸업 예정</sub></p>
 
@@ -107,7 +107,7 @@
 
 <h4>Certifications</h4>
 
-정보처리기사 · PCCP Java Lv.3 · TOEIC Speaking IM3
+개인정보관리사(CPPG) · 정보처리기사 · PCCP Java Lv.3 · TOEIC Speaking IM3
 
 <p align="right"><a href="#profile-top">Back to top ↑</a></p>
 
